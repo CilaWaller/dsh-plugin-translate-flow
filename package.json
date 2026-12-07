@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-translate-flow",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "自定义翻译流程：高度可自定义的可视化翻译链路，包含中译英、英译中、学术中文润色、学术英文润色等模块，每步独立调用，严格隔离。",
   "keywords": [
     "dsh",
@@ -26,7 +26,8 @@
     "./typert": "./lib/typert.host.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json",
-    "./locale/*.json": "./locale/*.json"
+    "./locale/*.json": "./locale/*.json",
+    "./docs/*": "./docs/*"
   },
   "icon": "./icon.svg",
   "dsh": {
@@ -35,6 +36,7 @@
     },
     "client": {
       "platform": "web",
+      "immediately": true,
       "inject": [
         "@deepseek-ai/dsh-api-gateway",
         "@deepseek-ai/dsh-client-ui-renderer",
@@ -50,6 +52,7 @@
     "locale/en.json",
     "locale/zh.json",
     "icon.svg",
+    "docs",
     "README.md",
     "README.zh.md",
     "LICENSE"
