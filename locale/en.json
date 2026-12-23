@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Translation Flow",
-    "description": "A customizable, context-isolated translation flow: a visual node chain with draggable module cards, automatic input/output nodes, and strict per-module execution.",
+    "description": "Visual translation pipeline for DSH: draggable module cards, automatic input/output nodes, and step-by-step execution with progress highlighting; built-in ZH-EN and academic polish modules, per-module prompt and model overrides, strict call isolation, precision presets, and a translate_flow agent tool.",
     "detail": "docs/DETAIL.md"
   }
 }

@@ -1,6 +1,6 @@
 # dsh-plugin-translate-flow
 
-Isolated, customizable translation flow for DeepSeek Harness.
+Isolated, customizable translation flow for DeepSeek Harness: a visual, draggable module chain with per-module model routing, precision presets, and a `translate_flow` agent tool.
 
 The plugin exposes one page:
 

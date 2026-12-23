@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-translate-flow",
   "version": "0.3.0",
-  "description": "自定义翻译流程：高度可自定义的可视化翻译链路，包含中译英、英译中、学术中文润色、学术英文润色等模块，每步独立调用，严格隔离。",
+  "description": "DeepSeek Harness（DSH）插件：可视化、可拖拽的翻译流水线。输入节点 → 任意模块链 → 输出节点，逐步执行并高亮进度；内置中译英、英译中、学术中文/英文润色，模块可增删、可就地编辑提示词并单独指定模型。每次模块调用严格隔离（独立 system、全新消息历史、无工具定义、冻结参数），并提供汉语/英文精译预设与 agent 工具 translate_flow。",
   "keywords": [
     "dsh",
     "dsh-plugin",

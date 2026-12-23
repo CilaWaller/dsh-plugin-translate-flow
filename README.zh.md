@@ -1,7 +1,7 @@
 # dsh-plugin-translate-flow
 
 严格隔离、可自定义的翻译流程插件，用于
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)。
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)：可视化拖拽模块链、逐模块模型路由、精译预设，并提供 `translate_flow` agent 工具。
 
 插件只暴露一个页面：
 
